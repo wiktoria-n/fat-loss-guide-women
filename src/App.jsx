@@ -26,7 +26,7 @@ export default function App() {
 
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-gray-100 flex flex-col" style={{ maxWidth: 480, margin: '0 auto' }}>
+      <div className="min-h-screen bg-[#F5F5F5] flex flex-col" style={{ maxWidth: 480, margin: '0 auto' }}>
         <Header />
         <main className="flex-1 overflow-y-auto pb-24">
           <Routes>

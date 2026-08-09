@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The No-Nonsense Fat Loss Guide for Busy Women</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red:    #c0392b;
+      --red-bg: #fff5f5;
+      --dark:   #1a1a1a;
+      --muted:  #666;
+      --border: #e5e5e5;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--dark);
+      background: #f7f7f7;
+    }
+
+    /* ── Layout ── */
+    .wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 48px 48px 64px;
+    }
+
+    @media (max-width: 640px) {
+      .wrapper { padding: 28px 20px 48px; }
+    }
+
+    /* ── Hero ── */
+    .hero {
+      border-bottom: 3px solid var(--red);
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--dark);
+      margin-bottom: 8px;
+    }
+
+    .hero .subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+
+    /* ── Table of contents ── */
+    .toc {
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--red);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+    }
+
+    .toc h2 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 12px;
+      border: none;
+      padding: 0;
+    }
+
+    .toc ol {
+      margin: 0 0 0 20px;
+      padding: 0;
+    }
+
+    .toc li { margin-bottom: 4px; }
+
+    .toc a {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .toc a:hover { color: var(--red); }
+
+    /* ── Sections ── */
+    section { margin-bottom: 56px; }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(20px, 3.5vw, 26px);
+      font-weight: 700;
+      color: var(--dark);
+      border-bottom: 3px solid var(--red);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+
+    h3 {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--red);
+      margin: 28px 0 10px;
+    }
+
+    p { margin-bottom: 14px; }
+
+    strong { font-weight: 600; }
+
+    ul, ol {
+      margin: 10px 0 16px 24px;
+      padding: 0;
+    }
+
+    li { margin-bottom: 6px; }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    /* ── Callout / blockquote ── */
+    .callout {
+      background: var(--red-bg);
+      border-left: 4px solid var(--red);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+
+    /* ── Plate formula ── */
+    .plate {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 16px 0 24px;
+    }
+
+    .plate-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 15px;
+    }
+
+    .plate-emoji { font-size: 22px; flex-shrink: 0; }
+    .plate-label { font-weight: 600; }
+    .plate-portion { margin-left: auto; font-size: 13px; color: var(--muted); font-weight: 500; }
+
+    /* ── Food cards ── */
+    .food-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 20px 0 28px;
+    }
+
+    @media (max-width: 540px) {
+      .food-grid { grid-template-columns: 1fr; }
+    }
+
+    .food-card {
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .food-card-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .food-card-sub {
+      font-size: 12px;
+      font-style: italic;
+      opacity: 0.7;
+      margin-bottom: 10px;
+    }
+
+    .food-card ul { margin: 0 0 0 18px; padding: 0; }
+    .food-card li { font-size: 14px; margin-bottom: 4px; }
+
+    .food-card.protein { background: #fff0ee; border: 1.5px solid #f5c2bb; }
+    .food-card.protein .food-card-title { color: var(--red); }
+
+    .food-card.veggies { background: #f0faf0; border: 1.5px solid #b2dfb2; }
+    .food-card.veggies .food-card-title { color: #2e7d32; }
+
+    .food-card.carbs { background: #fffbf0; border: 1.5px solid #ffe082; }
+    .food-card.carbs .food-card-title { color: #b8860b; }
+
+    .food-card.fats { background: #f0f9fb; border: 1.5px solid #80cbc4; }
+    .food-card.fats .food-card-title { color: #00695c; }
+
+    /* ── Reduce list ── */
+    .reduce-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .reduce-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 15px;
+    }
+
+    .reduce-item .ri-emoji { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+
+    /* ── Protein hits ── */
+    .protein-hits {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 16px 0 24px;
+    }
+
+    @media (max-width: 480px) {
+      .protein-hits { grid-template-columns: 1fr; }
+    }
+
+    .protein-hit-card {
+      background: var(--red-bg);
+      border: 1.5px solid #f5c2bb;
+      border-radius: 8px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .protein-hit-card .phi-emoji { font-size: 24px; flex-shrink: 0; }
+    .protein-hit-card .phi-label { font-size: 14px; font-weight: 500; flex: 1; }
+    .protein-hit-card .phi-amount { font-size: 15px; font-weight: 700; color: var(--red); }
+
+    /* ── Workout sessions ── */
+    .sessions {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .session-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .session-header {
+      background: var(--dark);
+      color: #fff;
+      padding: 10px 18px;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.03em;
+    }
+
+    .session-body {
+      padding: 12px 18px;
+      background: #fafafa;
+    }
+
+    .session-body ul { margin: 0 0 0 18px; }
+    .session-body li { font-size: 14px; margin-bottom: 5px; }
+
+    /* ── Supplements table ── */
+    .supp-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    .supp-table thead tr { background: var(--dark); color: #fff; }
+    .supp-table th { padding: 11px 14px; text-align: left; font-weight: 600; }
+    .supp-table tbody tr:nth-child(even) { background: #f9f9f9; }
+    .supp-table tbody tr:nth-child(odd) { background: #fff; }
+    .supp-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+
+    @media (max-width: 600px) {
+      .supp-table thead { display: none; }
+      .supp-table, .supp-table tbody, .supp-table tr, .supp-table td { display: block; width: 100%; }
+      .supp-table tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; padding: 10px 14px; }
+      .supp-table td { border: none; padding: 4px 0; }
+      .supp-table td::before { content: attr(data-label); font-weight: 600; display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 2px; }
+    }
+
+    /* ── Mistakes ── */
+    .mistakes {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .mistake-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .mistake-num {
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .mistake-title { font-weight: 600; margin-bottom: 2px; }
+    .mistake-body { font-size: 14px; color: #333; }
+
+    /* ── Week table ── */
+    .week-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    .week-table thead tr { background: var(--dark); color: #fff; }
+    .week-table th { padding: 11px 14px; text-align: left; font-weight: 600; }
+    .week-table tbody tr:nth-child(even) { background: #f9f9f9; }
+    .week-table tbody tr:nth-child(odd) { background: #fff; }
+    .week-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+    .week-table td:first-child { font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .week-table thead { display: none; }
+      .week-table, .week-table tbody, .week-table tr, .week-table td { display: block; width: 100%; }
+      .week-table tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; padding: 10px 14px; }
+      .week-table td { border: none; padding: 3px 0; }
+      .week-table td::before { content: attr(data-label); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); display: block; margin-bottom: 1px; }
+    }
+
+    /* ── CTA ── */
+    .cta {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 12px;
+      padding: 36px 40px;
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    .cta h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: #fff;
+      border: none;
+      padding: 0;
+      margin-bottom: 14px;
+      font-size: clamp(20px, 4vw, 28px);
+    }
+
+    .cta p { color: #ccc; font-size: 15px; margin-bottom: 24px; }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--red);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: background 0.2s;
+    }
+
+    .cta-btn:hover { background: #a93226; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── NEAT tips ── */
+    .neat-tips {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .neat-tip {
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .neat-tip .nt-emoji { font-size: 22px; display: block; margin-bottom: 4px; }
+
+    /* ── Sleep/stress cards ── */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    @media (max-width: 520px) { .two-col { grid-template-columns: 1fr; } }
+
+    .info-card {
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .info-card h4 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); margin-bottom: 10px; }
+    .info-card ul { margin: 0 0 0 18px; }
+    .info-card li { font-size: 14px; margin-bottom: 5px; }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>The No-Nonsense Fat Loss Guide for Busy Women</h1>
+    <p class="subtitle">Lose fat without giving up your life</p>
+  </div>
+
+  <!-- Table of Contents -->
+  <div class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#who">Who This Is For</a></li>
+      <li><a href="#deficit">The Only Fat Loss Rule That Matters</a></li>
+      <li><a href="#eat">What to Actually Eat</a></li>
+      <li><a href="#protein">Protein Is Non-Negotiable</a></li>
+      <li><a href="#training">Training for a Busy Schedule</a></li>
+      <li><a href="#supplements">Supplements Worth Taking</a></li>
+      <li><a href="#sleep">Sleep &amp; Stress</a></li>
+      <li><a href="#mistakes">Common Mistakes That Kill Progress</a></li>
+      <li><a href="#week">A Simple Week in Practice</a></li>
+    </ol>
+  </div>
+
+  <!-- Part 1 -->
+  <section id="who">
+    <h2>👋 Who This Is For</h2>
+    <p>You have a job, a family, a social life — and zero patience for juice cleanses, 2-hour gym sessions, or being told to "just meal prep on Sundays."</p>
+    <p>This guide is for women who want real results with a realistic lifestyle. No fluff, no magic pills, no guilt.</p>
+  </section>
+
+  <!-- Part 1 -->
+  <section id="deficit">
+    <h2>🔥 Part 1: The Only Fat Loss Rule That Matters</h2>
+    <p><strong>You must be in a calorie deficit.</strong></p>
+    <p>That's it. Every diet that has ever worked — keto, intermittent fasting, low carb, Weight Watchers — works because it puts you in a calorie deficit. The method is just the vehicle.</p>
+    <p>A calorie deficit means you consume fewer calories than your body burns.</p>
+
+    <h3>📐 How to Find Your Number</h3>
+    <ol>
+      <li>Take your bodyweight in kg and multiply by 22 — this gives your rough maintenance calories</li>
+      <li>Subtract 300–500 calories from that number</li>
+      <li>That is your daily fat loss target</li>
+    </ol>
+    <div class="callout">
+      ⚠️ Start at a 300 calorie deficit, not 500. Aggressive cuts backfire — you get hungry, you quit, you rebound.
+    </div>
+  </section>
+
+  <!-- Part 2 -->
+  <section id="eat">
+    <h2>🍽️ Part 2: What to Actually Eat</h2>
+    <p>Forget food rules. Focus on food structure.</p>
+
+    <h3>🥗 The Busy Woman's Plate Formula</h3>
+    <div class="plate">
+      <div class="plate-row"><span class="plate-emoji">🥩</span><span class="plate-label">Protein</span><span class="plate-portion">Palm-sized</span></div>
+      <div class="plate-row"><span class="plate-emoji">🥦</span><span class="plate-label">Vegetables</span><span class="plate-portion">Fist-sized or more</span></div>
+      <div class="plate-row"><span class="plate-emoji">🍚</span><span class="plate-label">Carbs</span><span class="plate-portion">Cupped hand-sized</span></div>
+      <div class="plate-row"><span class="plate-emoji">🥑</span><span class="plate-label">Fats</span><span class="plate-portion">Thumb-sized</span></div>
+    </div>
+    <p>No weighing, no apps required at this stage.</p>
+
+    <h3>✅ High-Priority Foods — Eat These Often</h3>
+    <div class="food-grid">
+      <div class="food-card protein">
+        <div class="food-card-title">🥩 Protein</div>
+        <div class="food-card-sub">Your most important macro</div>
+        <ul>
+          <li>🍗 Chicken breast</li>
+          <li>🦃 Turkey mince</li>
+          <li>🐟 White fish &amp; tuna</li>
+          <li>🥚 Eggs</li>
+          <li>🫙 Greek yoghurt (plain)</li>
+          <li>🧀 Cottage cheese</li>
+          <li>🥤 Protein shakes</li>
+        </ul>
+      </div>
+      <div class="food-card veggies">
+        <div class="food-card-title">🥦 Vegetables</div>
+        <div class="food-card-sub">Fill your plate</div>
+        <ul>
+          <li>🥦 Broccoli</li>
+          <li>🌿 Spinach</li>
+          <li>🫛 Courgette</li>
+          <li>🥒 Cucumber</li>
+          <li>🫑 Peppers</li>
+          <li>🫘 Green beans</li>
+          <li>🥬 Salad leaves</li>
+        </ul>
+      </div>
+      <div class="food-card carbs">
+        <div class="food-card-title">🍚 Carbs</div>
+        <div class="food-card-sub">Fuel, not the enemy</div>
+        <ul>
+          <li>🍚 Rice</li>
+          <li>🌾 Oats</li>
+          <li>🍠 Sweet potato</li>
+          <li>🥔 White potato</li>
+          <li>🍞 Wholegrain bread</li>
+          <li>🍌 Fruit</li>
+        </ul>
+      </div>
+      <div class="food-card fats">
+        <div class="food-card-title">🥑 Fats</div>
+        <div class="food-card-sub">Keep them moderate</div>
+        <ul>
+          <li>🫒 Olive oil</li>
+          <li>🥑 Avocado</li>
+          <li>🥚 Eggs</li>
+          <li>🥜 Nuts <em>(small portions)</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>⚠️ What to Reduce (Not Eliminate)</h3>
+    <div class="reduce-list">
+      <div class="reduce-item"><span class="ri-emoji">🍺</span><div><strong>Alcohol</strong> — liquid calories add up fast and lower your inhibitions around food</div></div>
+      <div class="reduce-item"><span class="ri-emoji">🍪</span><div><strong>Processed snacks</strong> — not because they are "bad", but because they are easy to overeat</div></div>
+      <div class="reduce-item"><span class="ri-emoji">🥫</span><div><strong>Sauces and dressings</strong> — hidden calorie bombs; measure them or swap for low-cal options</div></div>
+    </div>
+  </section>
+
+  <!-- Part 3 -->
+  <section id="protein">
+    <h2>💪 Part 3: Protein Is Non-Negotiable</h2>
+    <p>Most women eat far too little protein. This is the single biggest mistake.</p>
+
+    <h3>Why It Matters</h3>
+    <ul>
+      <li>✅ Keeps you full longer</li>
+      <li>✅ Preserves muscle while you lose fat (muscle = a faster metabolism)</li>
+      <li>✅ Costs your body more calories to digest than carbs or fat</li>
+    </ul>
+
+    <p><strong>🎯 Your target:</strong> 1.6–2.0g per kg of bodyweight per day<br>
+    <strong>Example:</strong> 70 kg woman = 112–140g protein per day</p>
+
+    <h3>Simple Ways to Hit It</h3>
+    <div class="protein-hits">
+      <div class="protein-hit-card"><span class="phi-emoji">🫙</span><span class="phi-label">Greek yoghurt (0% fat)</span><span class="phi-amount">~17g</span></div>
+      <div class="protein-hit-card"><span class="phi-emoji">🥚</span><span class="phi-label">2 eggs + 2 egg whites</span><span class="phi-amount">~20g</span></div>
+      <div class="protein-hit-card"><span class="phi-emoji">🍗</span><span class="phi-label">150g chicken breast</span><span class="phi-amount">~45g</span></div>
+      <div class="protein-hit-card"><span class="phi-emoji">🥤</span><span class="phi-label">1 scoop protein shake</span><span class="phi-amount">~25g</span></div>
+    </div>
+    <p>If you struggle to hit your protein from food alone, a protein shake is not cheating — it is practical.</p>
+  </section>
+
+  <!-- Part 4 -->
+  <section id="training">
+    <h2>🏋️ Part 4: Training for a Busy Schedule</h2>
+    <p>You do not need to live in the gym. You need to be consistent.</p>
+
+    <div class="callout">
+      <strong>⏱️ The minimum effective dose:</strong> 3 strength training sessions per week, 30–45 minutes each. That is enough to build and preserve muscle while losing fat.
+    </div>
+
+    <p>Cardio burns calories during the session. Strength training builds muscle, which burns more calories at rest — even when you are sitting on the sofa. Women who only do cardio often end up "skinny fat." You want to look toned and feel strong, not just weigh less.</p>
+
+    <h3>📋 A Simple 3-Day Programme</h3>
+    <div class="sessions">
+      <div class="session-card">
+        <div class="session-header">💪 Session A — Push + Core</div>
+        <div class="session-body">
+          <ul>
+            <li>Push-ups or dumbbell chest press: 3 × 10</li>
+            <li>Dumbbell shoulder press: 3 × 10</li>
+            <li>Tricep dips or dumbbell kickbacks: 3 × 12</li>
+            <li>Plank: 3 × 30–45 seconds</li>
+          </ul>
+        </div>
+      </div>
+      <div class="session-card">
+        <div class="session-header">🔙 Session B — Pull + Core</div>
+        <div class="session-body">
+          <ul>
+            <li>Dumbbell rows: 3 × 10 each arm</li>
+            <li>Lat pulldown or resistance band pull-apart: 3 × 12</li>
+            <li>Bicep curls: 3 × 12</li>
+            <li>Dead bug: 3 × 10</li>
+          </ul>
+        </div>
+      </div>
+      <div class="session-card">
+        <div class="session-header">🦵 Session C — Lower Body</div>
+        <div class="session-body">
+          <ul>
+            <li>Squats (bodyweight or goblet): 3 × 12</li>
+            <li>Romanian deadlift: 3 × 10</li>
+            <li>Hip thrusts: 3 × 12</li>
+            <li>Walking lunges: 3 × 10 each leg</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p>Rest 60–90 seconds between sets. Done in 30–40 minutes.</p>
+
+    <h3>🚶 Don't Overlook Daily Movement (NEAT)</h3>
+    <p>NEAT can account for 200–400 extra calories burned per day. That compounds massively over weeks.</p>
+    <div class="neat-tips">
+      <div class="neat-tip"><span class="nt-emoji">🪜</span>Take the stairs</div>
+      <div class="neat-tip"><span class="nt-emoji">📞</span>Walk during calls</div>
+      <div class="neat-tip"><span class="nt-emoji">🚗</span>Park further away</div>
+      <div class="neat-tip"><span class="nt-emoji">👟</span>7,000–10,000 steps/day</div>
+    </div>
+  </section>
+
+  <!-- Part 5 -->
+  <section id="supplements">
+    <h2>💊 Part 5: Supplements Worth Taking</h2>
+    <p>These are the only ones with strong evidence. Keep it simple.</p>
+
+    <table class="supp-table">
+      <thead>
+        <tr><th>Supplement</th><th>Dose</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Supplement">💪 Creatine Monohydrate</td>
+          <td data-label="Dose">5g/day</td>
+          <td data-label="Why">Preserves and builds muscle, improves strength, no loading required</td>
+        </tr>
+        <tr>
+          <td data-label="Supplement">🥤 Protein Powder</td>
+          <td data-label="Dose">As needed</td>
+          <td data-label="Why">Helps hit daily protein target conveniently</td>
+        </tr>
+        <tr>
+          <td data-label="Supplement">☀️ Vitamin D3</td>
+          <td data-label="Dose">1,000–2,000 IU/day</td>
+          <td data-label="Why">Most people are deficient; supports energy and mood</td>
+        </tr>
+        <tr>
+          <td data-label="Supplement">😴 Magnesium Glycinate</td>
+          <td data-label="Dose">200–400mg before bed</td>
+          <td data-label="Why">Improves sleep quality, reduces stress</td>
+        </tr>
+        <tr>
+          <td data-label="Supplement">🐟 Omega-3 Fish Oil</td>
+          <td data-label="Dose">1–2g EPA/DHA per day</td>
+          <td data-label="Why">Reduces inflammation, supports joint health</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      ❌ <strong>Skip:</strong> fat burners, detox teas, meal replacement shakes marketed for weight loss. They are expensive, ineffective, or both.
+    </div>
+  </section>
+
+  <!-- Part 6 -->
+  <section id="sleep">
+    <h2>😴 Part 6: Sleep &amp; Stress — The Overlooked Variables</h2>
+    <p>You can eat perfectly and train hard and still stall if you are sleep-deprived and chronically stressed.</p>
+
+    <div class="two-col">
+      <div class="info-card">
+        <h4>😴 Why Sleep Matters</h4>
+        <ul>
+          <li>Increases hunger hormone (ghrelin)</li>
+          <li>Decreases fullness hormone (leptin)</li>
+          <li>Raises cortisol → belly fat storage</li>
+          <li>Kills willpower and energy</li>
+        </ul>
+        <p style="margin-top:10px;font-size:14px;"><strong>Target: 7–9 hours. Non-negotiable.</strong></p>
+      </div>
+      <div class="info-card">
+        <h4>😤 Why Stress Matters</h4>
+        <ul>
+          <li>Chronic stress = chronic cortisol = fat retention</li>
+          <li>Drives emotional eating</li>
+        </ul>
+        <p style="margin-top:10px;font-size:14px;"><strong>Quick fixes:</strong></p>
+        <ul>
+          <li>🌳 10-min walk outside daily</li>
+          <li>📵 Phone off 30 min before bed</li>
+          <li>🙅 Say no to energy drains</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Part 7 -->
+  <section id="mistakes">
+    <h2>❌ Part 7: Common Mistakes That Kill Progress</h2>
+    <div class="mistakes">
+      <div class="mistake-card">
+        <div class="mistake-num">1</div>
+        <div><div class="mistake-title">🍽️ Eating too little</div><div class="mistake-body">Cutting to 1,000 calories or below slows your metabolism, causes muscle loss, and leads to bingeing. Eat enough — just less than maintenance.</div></div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-num">2</div>
+        <div><div class="mistake-title">📊 Not tracking anything</div><div class="mistake-body">Track for 2–3 weeks. Most people discover they are eating 30–50% more than they thought.</div></div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-num">3</div>
+        <div><div class="mistake-title">🏃 Too much cardio, too little lifting</div><div class="mistake-body">More cardio is not the answer. Lifting is.</div></div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-num">4</div>
+        <div><div class="mistake-title">📉 Expecting linear progress</div><div class="mistake-body">Weight fluctuates daily due to water, salt, hormones, and digestion. Judge weekly. Take photos — the scale lies.</div></div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-num">5</div>
+        <div><div class="mistake-title">📅 Starting over every Monday</div><div class="mistake-body">One bad meal is not a failed day. One bad day is not a failed week. Stay in the game.</div></div>
+      </div>
+      <div class="mistake-card">
+        <div class="mistake-num">6</div>
+        <div><div class="mistake-title">⏳ Waiting until everything is perfect</div><div class="mistake-body">The perfect time to start is now. Messy action beats perfect inaction every time.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Part 8 -->
+  <section id="week">
+    <h2>📅 Part 8: A Simple Week in Practice</h2>
+    <table class="week-table">
+      <thead>
+        <tr><th>Day</th><th>🏋️ Training</th><th>🍽️ Food Focus</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Day">Monday</td>
+          <td data-label="Training">Session A — Push</td>
+          <td data-label="Food Focus">🥚 High protein breakfast sets the tone</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Tuesday</td>
+          <td data-label="Training">Rest / walk</td>
+          <td data-label="Food Focus">👟 Hit step goal, prep simple dinner</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Wednesday</td>
+          <td data-label="Training">Session B — Pull</td>
+          <td data-label="Food Focus">🍗 Batch cook protein for 2–3 meals</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Thursday</td>
+          <td data-label="Training">Rest / walk</td>
+          <td data-label="Food Focus">🥗 Keep lunch simple — salad + protein</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Friday</td>
+          <td data-label="Training">Session C — Lower</td>
+          <td data-label="Food Focus">🍽️ Dinner out — choose protein + veg first</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Saturday</td>
+          <td data-label="Training">Walk / active rest</td>
+          <td data-label="Food Focus">😌 Flexible — stay mindful, not obsessive</td>
+        </tr>
+        <tr>
+          <td data-label="Day">Sunday</td>
+          <td data-label="Training">Rest</td>
+          <td data-label="Food Focus">🗓️ Light movement, prep for the week ahead</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>🚀 Ready to Go Further?</h2>
+    <p>This guide gives you the foundation. But knowledge alone doesn't change your body — consistency and a plan built around your life does.<br><br>If you want personalised workouts, a meal plan with your exact calories and macros, and weekly support so you actually stay on track — that is what I do.</p>
+  </div>
+
+  <footer>
+    <p>Created for busy women who are done with excuses and ready to see real results.</p>
+  </footer>
+
+</div>
+</body>
+</html>

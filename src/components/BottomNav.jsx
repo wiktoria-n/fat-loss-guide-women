@@ -11,24 +11,29 @@ const tabs = [
 
 export default function BottomNav() {
   return (
-    <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-50"
-         style={{ maxWidth: 480, margin: '0 auto', left: '50%', transform: 'translateX(-50%)', width: '100%' }}>
-      <div className="flex items-stretch">
+    <nav
+      className="fixed bottom-0 bg-white border-t border-gray-100 z-50"
+      style={{ left: '50%', transform: 'translateX(-50%)', width: '100%', maxWidth: 480 }}
+    >
+      <div className="flex items-stretch px-2">
         {tabs.map(({ to, icon: Icon, label }) => (
           <NavLink
             key={to}
             to={to}
             end={to === '/'}
             className={({ isActive }) =>
-              `flex-1 flex flex-col items-center justify-center py-2 gap-0.5 text-xs font-medium transition-colors ${
-                isActive ? 'text-brand-600' : 'text-gray-400'
+              `flex-1 flex flex-col items-center justify-center py-3 gap-1 text-xs font-medium transition-colors relative ${
+                isActive ? 'text-dark' : 'text-gray-400'
               }`
             }
           >
             {({ isActive }) => (
               <>
-                <Icon size={22} strokeWidth={isActive ? 2.2 : 1.7} />
-                <span>{label}</span>
+                {isActive && (
+                  <span className="absolute top-0 left-1/2 -translate-x-1/2 w-6 h-1 bg-accent rounded-b-full" />
+                )}
+                <Icon size={22} strokeWidth={isActive ? 2.2 : 1.6} />
+                <span className={isActive ? 'font-semibold' : ''}>{label}</span>
               </>
             )}
           </NavLink>

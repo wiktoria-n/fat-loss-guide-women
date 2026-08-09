@@ -1,25 +1,18 @@
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { Search } from 'lucide-react';
-import { useLocalStorage } from '../hooks/useLocalStorage';
 
 export default function Header() {
-  const [user] = useLocalStorage('user', null);
   const navigate = useNavigate();
-
   return (
-    <header className="bg-white border-b border-gray-200 sticky top-0 z-40">
-      <div className="flex items-center justify-between px-4 py-3">
-        <Link to="/" className="font-serif text-lg text-gray-900 leading-none">
-          Fat Loss Guide
-        </Link>
-        <button
-          onClick={() => navigate('/search')}
-          className="p-2 rounded-full text-gray-500 hover:text-brand-600 hover:bg-brand-50 transition-colors"
-          aria-label="Search"
-        >
-          <Search size={20} />
-        </button>
-      </div>
+    <header className="bg-[#F5F5F5] sticky top-0 z-40 px-4 pt-4 pb-1 flex items-center justify-between">
+      <span className="font-bold text-dark text-lg tracking-tight">Daily Plan</span>
+      <button
+        onClick={() => navigate('/search')}
+        className="w-9 h-9 rounded-full bg-white flex items-center justify-center shadow-sm text-gray-500 hover:text-dark transition-colors"
+        aria-label="Search"
+      >
+        <Search size={18} />
+      </button>
     </header>
   );
 }

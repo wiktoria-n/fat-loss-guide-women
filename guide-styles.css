@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 11pt;
+  line-height: 1.75;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+@page {
+  margin: 20mm 18mm 20mm 18mm;
+}
+
+/* ── Title ── */
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30pt;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  padding-top: 10px;
+}
+
+h1 + h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 12pt;
+  font-weight: 400;
+  color: #c0392b;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  border: none;
+}
+
+/* ── Section headings ── */
+h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17pt;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-top: 36px;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 3px solid #c0392b;
+}
+
+h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 11.5pt;
+  font-weight: 600;
+  color: #c0392b;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+/* ── Body text ── */
+p {
+  margin-bottom: 12px;
+}
+
+strong {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 28px 0;
+}
+
+ul, ol {
+  margin: 10px 0 14px 22px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* ── Blockquote callout ── */
+blockquote {
+  background: #fff5f5;
+  border-left: 4px solid #c0392b;
+  border-radius: 0 6px 6px 0;
+  margin: 18px 0;
+  padding: 14px 18px;
+  color: #333;
+  font-style: normal;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+/* ── Tables ── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 10.5pt;
+  page-break-inside: avoid;
+}
+
+thead tr {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+thead th {
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+tbody td {
+  padding: 9px 14px;
+  border-bottom: 1px solid #ebebeb;
+  vertical-align: top;
+}
+
+/* ── Protein hits table ── */
+.protein-hits table {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1.5px solid #f0e0e0;
+}
+
+.protein-hits thead tr {
+  background-color: #c0392b;
+}
+
+.protein-hits tbody td:last-child {
+  font-weight: 600;
+  color: #c0392b;
+  text-align: right;
+}
+
+/* ── Food grid: 2x2 card layout ── */
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 18px 0 24px 0;
+}
+
+.food-card {
+  border-radius: 10px;
+  padding: 14px 16px;
+  page-break-inside: avoid;
+}
+
+.food-card ul {
+  margin: 8px 0 0 18px;
+  padding: 0;
+}
+
+.food-card li {
+  font-size: 10.5pt;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+
+.food-card-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5pt;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.food-card-sub {
+  font-size: 9.5pt;
+  font-style: italic;
+  margin-bottom: 6px;
+  opacity: 0.75;
+}
+
+/* Protein card — warm red */
+.food-card.protein {
+  background: #fff0ee;
+  border: 1.5px solid #f5c2bb;
+}
+.food-card.protein .food-card-title {
+  color: #c0392b;
+}
+
+/* Veggies card — fresh green */
+.food-card.veggies {
+  background: #f0faf0;
+  border: 1.5px solid #b2dfb2;
+}
+.food-card.veggies .food-card-title {
+  color: #2e7d32;
+}
+
+/* Carbs card — warm amber */
+.food-card.carbs {
+  background: #fffbf0;
+  border: 1.5px solid #ffe082;
+}
+.food-card.carbs .food-card-title {
+  color: #b8860b;
+}
+
+/* Fats card — soft teal */
+.food-card.fats {
+  background: #f0f9fb;
+  border: 1.5px solid #80cbc4;
+}
+.food-card.fats .food-card-title {
+  color: #00695c;
+}
+
+/* ── Footer italic ── */
+em {
+  color: #777;
+  font-style: italic;
+}
+
+code {
+  background: #f3f3f3;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 10pt;
+}
