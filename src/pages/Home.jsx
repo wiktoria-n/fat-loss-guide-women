@@ -71,7 +71,7 @@ export default function Home() {
       <div className="bg-brand-600 rounded-2xl p-4 flex gap-4 text-white">
         <div className="flex-1 text-center">
           <div className="text-2xl font-bold">{user?.targetCalories ?? '—'}</div>
-          <div className="text-white/75 text-xs mt-0.5">kcal target</div>
+          <div className="text-white/75 text-xs mt-0.5">calorie target</div>
         </div>
         <div className="w-px bg-white/20" />
         <div className="flex-1 text-center">
