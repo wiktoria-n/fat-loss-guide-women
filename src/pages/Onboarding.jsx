@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { ChevronRight, ChevronLeft } from 'lucide-react';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 
@@ -30,7 +29,6 @@ export default function Onboarding() {
   const [weight, setWeight] = useState('');
   const [activity, setActivity] = useState('light');
   const [, setUser] = useLocalStorage('user', null);
-  const navigate = useNavigate();
 
   const calcTargets = () => {
     const level = ACTIVITY_LEVELS.find((a) => a.id === activity);
@@ -54,7 +52,7 @@ export default function Onboarding() {
       startDate: new Date().toISOString().split('T')[0],
       startWeight: w,
     });
-    navigate('/');
+    window.location.replace('/');
   };
 
   const { targetCalories, targetProtein } = step === 4 ? calcTargets() : {};
