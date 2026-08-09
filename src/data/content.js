@@ -1,0 +1,46 @@
+// Flat search index — every searchable item in the app
+export const searchIndex = [
+  // Nutrition
+  { section: 'Nutrition', title: 'Calorie deficit', body: 'You must be in a calorie deficit. Every diet that has ever worked works because it puts you in a calorie deficit.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'How to calculate your calories', body: 'Take your bodyweight in kg and multiply by your activity level to get maintenance. Subtract 300–500 calories for fat loss.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Protein target', body: 'Aim for 1.6–2.0g of protein per kg of bodyweight per day. For a 70kg woman that is 112–140g protein daily.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'The plate formula', body: 'Every meal: palm-sized protein, fist-sized vegetables, cupped hand of carbs, thumb-sized fats.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Best protein foods', body: 'Chicken breast, turkey mince, white fish, tuna, eggs, Greek yoghurt, cottage cheese, protein shakes.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Best vegetables', body: 'Broccoli, spinach, courgette, cucumber, peppers, green beans, salad leaves.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Best carbs', body: 'Rice, oats, sweet potato, white potato, wholegrain bread, fruit.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Healthy fats', body: 'Olive oil, avocado, eggs, nuts (small portions — they are calorie-dense).', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Alcohol', body: 'Liquid calories add up fast and alcohol lowers your willpower around food. Reduce rather than eliminate.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Processed snacks', body: 'Not because they are bad — because they are easy to overeat. Keep them out of the house.', path: '/nutrition' },
+  { section: 'Nutrition', title: 'Sauces and dressings', body: 'Hidden calorie bombs. Measure them or swap for low-calorie options like hot sauce or mustard.', path: '/nutrition' },
+  // Workouts
+  { section: 'Workouts', title: '3-day strength programme', body: 'Three 30–45 minute sessions per week. Session A: Push + Core. Session B: Pull + Core. Session C: Lower Body.', path: '/workouts' },
+  { section: 'Workouts', title: 'Why strength training not cardio', body: 'Cardio burns calories during the session. Strength training builds muscle which burns more calories at rest. You want to look toned and feel strong, not just weigh less.', path: '/workouts' },
+  { section: 'Workouts', title: 'Session A — Push and Core', body: 'Push-ups or dumbbell chest press, dumbbell shoulder press, tricep dips or kickbacks, plank.', path: '/workouts' },
+  { section: 'Workouts', title: 'Session B — Pull and Core', body: 'Dumbbell rows, lat pulldown or resistance band pull-apart, bicep curls, dead bug.', path: '/workouts' },
+  { section: 'Workouts', title: 'Session C — Lower Body', body: 'Squats, Romanian deadlift, hip thrusts, walking lunges.', path: '/workouts' },
+  { section: 'Workouts', title: 'NEAT — daily movement', body: 'Non-exercise activity thermogenesis. Take the stairs, walk during calls, park further away. Aim for 7,000–10,000 steps per day.', path: '/workouts' },
+  { section: 'Workouts', title: 'Rest between sets', body: 'Rest 60–90 seconds between sets. This keeps the workout intense but manageable in 30–40 minutes.', path: '/workouts' },
+  { section: 'Workouts', title: 'Hip thrusts', body: 'Drive through your heels. Squeeze your glutes at the top for 1 second. 3 sets of 12 reps.', path: '/workouts' },
+  { section: 'Workouts', title: 'Romanian deadlift', body: 'Hinge at the hips with a soft knee bend. Feel the stretch in your hamstrings. 3 sets of 10 reps.', path: '/workouts' },
+  { section: 'Workouts', title: 'Squats', body: 'Chest tall, knees track over toes, break at hips first. Goblet squat is great for beginners. 3 sets of 12 reps.', path: '/workouts' },
+  // Supplements
+  { section: 'Supplements', title: 'Creatine monohydrate', body: 'Take 5g per day. Preserves and builds muscle, improves strength. No loading phase required.', path: '/supplements' },
+  { section: 'Supplements', title: 'Protein powder', body: 'Use as needed to hit your daily protein target. Not magic — just convenient. Whey is fast-absorbing.', path: '/supplements' },
+  { section: 'Supplements', title: 'Vitamin D3', body: '1,000–2,000 IU per day with a meal. Most people are deficient. Supports energy, mood, and hormone balance.', path: '/supplements' },
+  { section: 'Supplements', title: 'Magnesium glycinate', body: '200–400mg before bed. Improves sleep quality and reduces stress.', path: '/supplements' },
+  { section: 'Supplements', title: 'Omega-3 fish oil', body: '1–2g EPA/DHA per day with a meal. Reduces inflammation and supports joint health.', path: '/supplements' },
+  { section: 'Supplements', title: 'What to skip', body: 'Skip fat burners, detox teas, and meal replacement shakes marketed for weight loss. They are expensive and ineffective.', path: '/supplements' },
+  // Sleep & Stress
+  { section: 'Sleep & Stress', title: 'Sleep and fat loss', body: 'Poor sleep increases ghrelin (hunger hormone) and decreases leptin (fullness hormone). You will feel hungrier and crave sugar.', path: '/sleep' },
+  { section: 'Sleep & Stress', title: 'Sleep target', body: 'Aim for 7–9 hours per night. This is non-negotiable for fat loss and recovery.', path: '/sleep' },
+  { section: 'Sleep & Stress', title: 'Cortisol and belly fat', body: 'Chronic stress increases cortisol, which drives fat storage especially around the belly.', path: '/sleep' },
+  { section: 'Sleep & Stress', title: 'Sleep hygiene tips', body: 'Put your phone down 30 minutes before bed. Keep your room cool and dark. Magnesium glycinate before bed helps.', path: '/sleep' },
+  { section: 'Sleep & Stress', title: 'Stress management', body: 'A 10-minute walk outside daily. Say no to things that drain you. Deep breathing and journaling both lower cortisol.', path: '/sleep' },
+  // Common mistakes
+  { section: 'Common Mistakes', title: 'Eating too little', body: 'Cutting to 1,000 calories or below slows your metabolism and causes muscle loss. Eat enough — just less than maintenance.', path: '/nutrition' },
+  { section: 'Common Mistakes', title: 'Not tracking anything', body: 'Track what you eat for 2–3 weeks. Most people discover they eat 30–50% more than they thought.', path: '/nutrition' },
+  { section: 'Common Mistakes', title: 'Too much cardio not enough lifting', body: 'More cardio is not the answer. Lifting is. Cardio is a tool, not the solution.', path: '/workouts' },
+  { section: 'Common Mistakes', title: 'Expecting linear progress', body: 'Your weight will fluctuate daily based on water, salt, hormones, and digestion. Judge progress weekly, not daily.', path: '/progress' },
+  { section: 'Common Mistakes', title: 'Starting over every Monday', body: 'One bad meal is not a failed day. One bad day is not a failed week. Stop restarting. Stay in the game.', path: '/' },
+  { section: 'Common Mistakes', title: 'Waiting for the perfect time', body: 'The perfect time to start is now. Messy action beats perfect inaction every time.', path: '/' },
+];
